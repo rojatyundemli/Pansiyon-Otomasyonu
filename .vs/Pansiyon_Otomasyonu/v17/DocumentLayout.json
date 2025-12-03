@@ -1,0 +1,376 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|c:\\users\\rojat\\source\\repos\\pansiyon_otomasyonu\\pansiyon_otomasyonu\\musterikayit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\musterikayit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\musterikayit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\musterikayit.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\musterikayit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\musterikayit.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\sqlconnectionhelpercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\sqlconnectionhelpercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\oda_atama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\oda_atama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\gecmisislemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\gecmisislemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\anasayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\odabilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\odabilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\Login_frm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\Login_frm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaKiralama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\OdaKiralama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\sqlTableChecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\sqlTableChecker.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\login_frm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\login_frm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaTeslimcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\OdaTeslimcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\odateslimcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\odateslimcs.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\odakiralama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\odakiralama.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaBilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\OdaBilgi.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriListele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\MusteriListele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\pansiyon_otomasyonu\\musterilistele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:pansiyon_otomasyonu\\musterilistele.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\LoginActivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\LoginActivity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\GecmisIslemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\GecmisIslemler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\AnaSayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{20ACB1AE-B0AF-418E-AA60-6486249C6604}|Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu.csproj|solutionrelative:Pansiyon_Otomasyonu\\AnaSayfa.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GecmisIslemler.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\GecmisIslemler.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\GecmisIslemler.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\GecmisIslemler.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\GecmisIslemler.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T09:23:20.327Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MusteriKayit.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriKayit.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\MusteriKayit.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriKayit.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\MusteriKayit.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAG8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T14:10:31.776Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MusteriKayit.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriKayit.Designer.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\MusteriKayit.Designer.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriKayit.Designer.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\MusteriKayit.Designer.cs",
+              "ViewState": "AQIAAKgAAAAAAAAAAAAlwLsAAAAGAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-13T13:06:59.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AnaSayfa.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\AnaSayfa.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\AnaSayfa.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\AnaSayfa.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\AnaSayfa.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T09:23:11.813Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OdaBilgi.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaBilgi.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\OdaBilgi.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaBilgi.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\OdaBilgi.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T08:38:40.312Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Login_frm.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\Login_frm.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\Login_frm.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\Login_frm.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\Login_frm.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T12:06:32.065Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "OdaKiralama.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaKiralama.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\OdaKiralama.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaKiralama.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\OdaKiralama.cs",
+              "ViewState": "AQIAAK0AAAAAAAAAAAAuwCAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-07T11:48:00.902Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MusteriKayit.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriKayit.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\MusteriKayit.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriKayit.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\MusteriKayit.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T11:43:11.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "oda_atama.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\oda_atama.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\oda_atama.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\oda_atama.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\oda_atama.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T09:23:57.992Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SQLConnectionHelpercs.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T09:28:24.228Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SQLConnectionHelpercs.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\SQLConnectionHelpercs.cs",
+              "ViewState": "AQIAAIUAAAAAAAAAAAAAABAAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T09:28:25.559Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "sqlTableChecker.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\sqlTableChecker.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\sqlTableChecker.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\sqlTableChecker.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\sqlTableChecker.cs",
+              "ViewState": "AQIAAGEAAAAAAAAAAAAIwF0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-12T09:28:29.555Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Login_frm.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\Login_frm.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\Login_frm.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\Login_frm.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\Login_frm.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T11:57:05.651Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OdaTeslimcs.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaTeslimcs.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\OdaTeslimcs.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaTeslimcs.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\OdaTeslimcs.cs",
+              "ViewState": "AQIAAAoAAAAAAAAAAAAawCIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:54:48.468Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "OdaTeslimcs.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaTeslimcs.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\OdaTeslimcs.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaTeslimcs.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\OdaTeslimcs.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:54:27.227Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "OdaKiralama.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaKiralama.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\OdaKiralama.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaKiralama.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\OdaKiralama.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:48:17.768Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "OdaBilgi.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaBilgi.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\OdaBilgi.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\OdaBilgi.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\OdaBilgi.cs",
+              "ViewState": "AQIAAJYAAAAAAAAAAIAwwCcAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:38:36.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MusteriListele.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriListele.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\MusteriListele.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriListele.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\MusteriListele.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:14:49.589Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MusteriListele.cs [Tasar\u0131m]",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriListele.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\MusteriListele.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\MusteriListele.cs [Tasar\u0131m]",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\MusteriListele.cs [Tasar\u0131m]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-11T09:14:39.011Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginActivity.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\LoginActivity.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\LoginActivity.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\LoginActivity.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\LoginActivity.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADIAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T14:41:58.186Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "GecmisIslemler.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\GecmisIslemler.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\GecmisIslemler.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\GecmisIslemler.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\GecmisIslemler.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAAD4vyUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-10T13:23:07.263Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "AnaSayfa.cs",
+              "DocumentMoniker": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\AnaSayfa.cs",
+              "RelativeDocumentMoniker": "Pansiyon_Otomasyonu\\AnaSayfa.cs",
+              "ToolTip": "C:\\Users\\rojat\\source\\repos\\Pansiyon_Otomasyonu\\Pansiyon_Otomasyonu\\AnaSayfa.cs",
+              "RelativeToolTip": "Pansiyon_Otomasyonu\\AnaSayfa.cs",
+              "ViewState": "AQIAABMAAAAAAAAAAAAgwBUAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-09T09:42:41.903Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
